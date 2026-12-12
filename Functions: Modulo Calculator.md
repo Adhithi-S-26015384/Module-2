@@ -23,10 +23,10 @@ To write a Python program that defines a function which accepts two values and r
     result(a, b) 
 
 ## Output
-Enter the first number: 17
-
-Enter the second number: 5
-
-Modulo: 2
+    Enter the first number: 17
+    
+    Enter the second number: 5
+    
+    Modulo: 2
 ## Result
 Thus, a Python program that defines a function to find the modulo of two values using the % operator was written and executed successfully, and the output was verified.
